@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+service_account.json
+*.pyc
+__pycache__/
+.env
+.DS_Store
